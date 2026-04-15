@@ -360,4 +360,8 @@ MigrationBackup/
 .ionide/
 
 # Fody - auto-generated XML schema
-FodyWeavers.xsd
+FodyWeavers.xsdbin/
+obj/
+InventoryForm.resx/
+inventory-manager.csproj/
+inventory-manager.csproj.user
